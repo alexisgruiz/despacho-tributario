@@ -1,0 +1,4 @@
+id,nombre,rol,cliente_vinculado,asunto,fecha_alta,estado
+1790000001001,GRAN EMPRESA EJEMPLO S.A.,cliente,GRAN EMPRESA EJEMPLO S.A.,Cumplimiento mensual,2026-01-10,activo
+0990000002001,SOCIEDAD EJEMPLO S.A.S.,cliente,SOCIEDAD EJEMPLO S.A.S.,Conciliación IR 2025,2026-02-01,activo
+1790000099001,DISTRIBUIDORA FICTICIA CIA. LTDA.,contraparte,GRAN EMPRESA EJEMPLO S.A.,Reclamo comercial (ficticio),2026-03-15,activo

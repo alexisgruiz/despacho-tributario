@@ -1,0 +1,6 @@
+{
+  "cliente": {"id": "1790000099001", "nombre": "Distribuidora Ficticia Cía. Ltda."},
+  "asunto": "Planificación de dividendos 2027 (ficticio)",
+  "contrapartes": [{"id": "", "nombre": "Gran Empresa Ejemplo SA"}],
+  "partes_relacionadas": [{"id": "0900000005001", "nombre": "EMPRENDEDOR EJEMPLO"}]
+}

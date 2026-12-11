@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "ask": [
+      "Edit(/config/**)",
+      "Edit(/normativa/**)",
+      "Edit(/ejemplos/**)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}

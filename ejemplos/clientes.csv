@@ -1,0 +1,5 @@
+ruc,razon_social,tipo,contribuyente_especial,regimen,iva,agente_retencion,sector_publico,galapagos,ciudad,utilidades_no_distribuidas,isd_tarjeta_exterior
+0990000002001,SOCIEDAD EJEMPLO S.A.S.,sociedad,no,general,mensual,si,no,no,GUAYAQUIL,si,no
+1790000001001,GRAN EMPRESA EJEMPLO S.A.,sociedad,si,general,mensual,si,no,no,QUITO,no,no
+0900000005001,EMPRENDEDOR EJEMPLO,persona_natural,no,rimpe_emprendedor,semestral,no,no,no,GUAYAQUIL,no,no
+0900000000001,PROFESIONAL EJEMPLO,persona_natural,no,general,semestral,no,no,no,GUAYAQUIL,no,si

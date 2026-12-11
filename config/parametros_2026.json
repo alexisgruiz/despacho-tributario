@@ -1,0 +1,515 @@
+{
+  "_meta": {
+    "ejercicio": 2026,
+    "fecha_corte": "2026-12-11 (actualizado con búsqueda web)",
+    "fuente_detallada": "normativa/valores_legales_vigentes_2026.md",
+    "estados": {
+      "verificado": "leído en la codificación oficial del SRI (LRTI 2026-04-01, RALORTI 2026-05-22, COT 2026-10-19)",
+      "secundaria": "confirmado solo en prensa o en un estudio jurídico; confirmar antes de presentarlo a un cliente",
+      "no_verificado": "sin fuente; el script se detiene o lo marca como advertencia",
+      "verificado_portal_sri": "cifra oficial del portal o de una publicación del SRI (sri.gob.ec); el artículo de la norma no se leyó. Sirve para trabajar; citar la norma antes de firmar"
+    },
+    "ultima_revision": "2026-12-11 (portal SRI)"
+  },
+  "iva": {
+    "tarifa_general": {
+      "valor": 0.15,
+      "estado": "verificado",
+      "base": "LRTI art. 65; DE 198 (RO S 520, 18-mar-2024); DE 470 (RO S 700, 10-dic-2024); RALORTI art. 141 inc. 3 (DE 213, RO 6S 166, 18-nov-2025)"
+    },
+    "tarifas_validas": {
+      "valor": [
+        0,
+        0.05,
+        0.08,
+        0.13,
+        0.15
+      ],
+      "estado": "verificado",
+      "base": "LRTI arts. 65 y siguiente; RALORTI art. 140.2. El 8% solo se aplica en los feriados que fije un decreto"
+    }
+  },
+  "renta_sociedades": {
+    "tarifa": {
+      "valor": 0.25,
+      "estado": "verificado",
+      "base": "LRTI art. 37"
+    },
+    "recargo_puntos": {
+      "valor": 0.03,
+      "estado": "verificado",
+      "base": "LRTI art. 37 lits. a) y b): composición societaria no informada, o paraíso fiscal en la cadena con beneficiario efectivo residente"
+    },
+    "limite_amortizacion_perdidas": {
+      "valor": 0.25,
+      "anios": 5,
+      "estado": "verificado",
+      "base": "LRTI art. 11"
+    },
+    "participacion_trabajadores": {
+      "valor": 0.15,
+      "estado": "secundaria",
+      "base": "Código del Trabajo art. 97 (texto no cargado). RALORTI art. 46 num. 5 menciona el 15% sobre ingresos exentos"
+    }
+  },
+  "renta_personas_naturales": {
+    "tabla": {
+      "estado": "verificado",
+      "base": "LRTI art. 36 lit. a); Res. NAC-DGERCGC25-00000043 (29-dic-2025), tabla leída en el PDF oficial del SRI el 11-dic-2026",
+      "tramos": [
+        [
+          0,
+          12208,
+          0,
+          0.0
+        ],
+        [
+          12208,
+          15549,
+          0,
+          0.05
+        ],
+        [
+          15549,
+          20188,
+          167,
+          0.1
+        ],
+        [
+          20188,
+          26700,
+          631,
+          0.12
+        ],
+        [
+          26700,
+          35136,
+          1412,
+          0.15
+        ],
+        [
+          35136,
+          46575,
+          2678,
+          0.2
+        ],
+        [
+          46575,
+          62005,
+          4965,
+          0.25
+        ],
+        [
+          62005,
+          82679,
+          8823,
+          0.3
+        ],
+        [
+          82679,
+          109956,
+          15025,
+          0.35
+        ],
+        [
+          109956,
+          null,
+          24572,
+          0.37
+        ]
+      ]
+    },
+    "rebaja_gastos_personales": {
+      "porcentaje": 0.18,
+      "canastas_sin_cargas": 7,
+      "canastas_enfermedad_catastrofica": 100,
+      "canastas_por_cargas": {
+        "valor": {
+          "0": 7,
+          "1": 9,
+          "2": 11,
+          "3": 14,
+          "4": 17,
+          "5": 20
+        },
+        "estado": "secundaria",
+        "base": "Tabla del RO S 335 (20-jun-2023, pág. 19; imagen no leída). Conteos tomados de Bloomberg Línea; los extremos (7 y 100) sí están en el texto de la LRTI. 5 o más cargas = 20. El 11-dic-2026 se buscó en el portal SRI sin hallar la tabla en texto: sigue pendiente"
+      },
+      "estado": "verificado",
+      "base": "LRTI art. innumerado después del art. 10"
+    },
+    "canasta_familiar_basica_enero": {
+      "valor": 821.8,
+      "estado": "verificado",
+      "base": "Formulario oficial SRI-GP 2026 (proyección de gastos personales): 'VALOR USD CANASTA FAMILIAR BÁSICA' = 821,80, CFB de enero según el INEC"
+    }
+  },
+  "herencias_donaciones": {
+    "tabla": {
+      "estado": "verificado",
+      "base": "LRTI art. 36 lit. d), Tabla No. 2; Res. NAC-DGERCGC25-00000043 (2S RO 194, 30-dic-2025). Tabla leída en el PDF oficial del SRI el 11-dic-2026",
+      "tramos": [
+        [
+          0,
+          78527,
+          0,
+          0.0
+        ],
+        [
+          78527,
+          157053,
+          0,
+          0.05
+        ],
+        [
+          157053,
+          314108,
+          3926,
+          0.1
+        ],
+        [
+          314108,
+          471193,
+          19632,
+          0.15
+        ],
+        [
+          471193,
+          628268,
+          43195,
+          0.2
+        ],
+        [
+          628268,
+          785321,
+          74609,
+          0.25
+        ],
+        [
+          785321,
+          942353,
+          113873,
+          0.3
+        ],
+        [
+          942353,
+          null,
+          160982,
+          0.35
+        ]
+      ]
+    },
+    "reduccion_primer_grado_herencias": {
+      "valor": 0.5,
+      "estado": "verificado",
+      "base": "LRTI art. 36 lit. d). No aplica a donaciones. El RALORTI art. 60 exonera, pero prevalece la ley"
+    },
+    "nuda_propiedad_inmuebles": {
+      "valor": 0.4,
+      "estado": "verificado",
+      "base": "RALORTI art. 58 num. 7"
+    }
+  },
+  "dividendos": {
+    "residentes": {
+      "valor": 0.12,
+      "estado": "verificado",
+      "base": "LRTI art. 39.2"
+    },
+    "no_residentes": {
+      "valor": 0.1,
+      "estado": "verificado",
+      "base": "LRTI art. 39.2 num. 4"
+    },
+    "paraiso_o_sin_reporte": {
+      "valor": 0.14,
+      "estado": "verificado",
+      "base": "LRTI art. 39.2 nums. 4 y 5"
+    },
+    "franja_exenta_sbu": {
+      "valor": 3,
+      "estado": "verificado",
+      "base": "LRTI art. 39.2 num. 7"
+    }
+  },
+  "enajenacion_acciones": {
+    "tarifa_unica": {
+      "valor": 0.1,
+      "estado": "verificado",
+      "base": "LRTI art. innumerado antes del art. 37.1"
+    }
+  },
+  "sbu": {
+    "valor": 482.0,
+    "estado": "verificado_portal_sri",
+    "base": "AM MDT-2025-195 (RO S 187, 18-dic-2025). Confirmado indirectamente en sri.gob.ec ISD: '3 SBU 2026 = USD 1.446,00' (=482). Portal SRI (sri.gob.ec), leído el 11-dic-2026"
+  },
+  "multas_intereses": {
+    "multa_mensual_con_impuesto": {
+      "valor": 0.03,
+      "tope": 1.0,
+      "estado": "verificado",
+      "base": "LRTI art. 100"
+    },
+    "multa_mensual_sin_impuesto": {
+      "valor": 0.001,
+      "tope": 0.05,
+      "estado": "verificado",
+      "base": "LRTI art. 100"
+    },
+    "interes_mora": {
+      "valor": null,
+      "estado": "no_verificado",
+      "base": "COT art. 21: tasa activa referencial a 90 días del BCE, por trimestre. Ingresar la tasa de cada trimestre a mano"
+    }
+  },
+  "vencimientos": {
+    "dia_por_noveno_digito": {
+      "valor": {
+        "1": 10,
+        "2": 12,
+        "3": 14,
+        "4": 16,
+        "5": 18,
+        "6": 20,
+        "7": 22,
+        "8": 24,
+        "9": 26,
+        "0": 28
+      },
+      "estado": "verificado",
+      "base": "RALORTI arts. 72, 102 y 158"
+    },
+    "contribuyente_especial_dia": {
+      "valor": 11,
+      "estado": "verificado",
+      "base": "RALORTI art. 254 (renta, IVA, retenciones e ICE)"
+    },
+    "estado_empresas_publicas_dia": {
+      "valor": 20,
+      "estado": "verificado",
+      "base": "RALORTI arts. 72 y 158"
+    },
+    "galapagos_dia": {
+      "valor": 28,
+      "estado": "verificado",
+      "base": "RALORTI arts. 72, 102 y 158"
+    },
+    "regla_traslado": {
+      "estado": "verificado",
+      "base": "RALORTI arts. 72, 102 y 158: pasa al siguiente día hábil; si cae en el mes siguiente, se adelanta al último día hábil del mes. Art. 254: los contribuyentes especiales siempre pasan al día hábil siguiente"
+    }
+  },
+  "rimpe": {
+    "limite_ingresos": {
+      "valor": 300000,
+      "estado": "verificado",
+      "base": "LRTI art. 97.3"
+    },
+    "limite_negocio_popular": {
+      "valor": 20000,
+      "estado": "verificado",
+      "base": "LRTI art. 97.3"
+    },
+    "tabla_negocios_populares": {
+      "estado": "verificado_portal_sri",
+      "base": "LRTI art. 97.6 (tabla en imagen, RO S 335, 20-jun-2023). Cifras confirmadas en sri.gob.ec/rimpe ('Para el periodo fiscal 2024 en adelante'). Portal SRI (sri.gob.ec), leído el 11-dic-2026",
+      "tramos_cuota_fija": [
+        [
+          0,
+          2500,
+          0
+        ],
+        [
+          2500,
+          5000,
+          5
+        ],
+        [
+          5000,
+          10000,
+          15
+        ],
+        [
+          10000,
+          15000,
+          35
+        ],
+        [
+          15000,
+          20000,
+          60
+        ]
+      ]
+    },
+    "tabla_emprendedores": {
+      "estado": "verificado_portal_sri",
+      "base": "LRTI art. 97.6 (tabla en imagen). Cifras confirmadas en sri.gob.ec/rimpe. Portal SRI (sri.gob.ec), leído el 11-dic-2026",
+      "tramos": [
+        [
+          20000,
+          50000,
+          60,
+          0.01
+        ],
+        [
+          50000,
+          75000,
+          360,
+          0.0125
+        ],
+        [
+          75000,
+          100000,
+          672.5,
+          0.015
+        ],
+        [
+          100000,
+          200000,
+          1047.5,
+          0.0175
+        ],
+        [
+          200000,
+          300000,
+          2797.52,
+          0.02
+        ]
+      ]
+    },
+    "plazo_renta_anual": {
+      "valor": {
+        "rimpe_persona_natural_y_negocio_popular_mes": 5,
+        "rimpe_emprendedor_sociedad_mes": 4,
+        "dia": "noveno dígito (10 a 28); Galápagos día 28"
+      },
+      "estado": "verificado_portal_sri",
+      "base": "LRTI art. 97.8 y RALORTI art. 230 fijan el tope ('hasta el mes de junio') y remiten a resolución del SRI. Meses y días tomados de sri.gob.ec/rimpe, que cita las Res. NAC-DGERCGC21-00000060 y NAC-DGERCGC24-00000027 (texto de las resoluciones no leído). Ojo: el cuadro 'Deberes formales' de la misma página dice marzo/abril; prevalece la tabla de plazos, coherente con la prensa 2025-2026. Portal SRI (sri.gob.ec), leído el 11-dic-2026"
+    }
+  },
+  "pago_a_cuenta_utilidades": {
+    "tabla": {
+      "estado": "verificado_portal_sri",
+      "base": "LRTI art. 39.2.1 (Ley Orgánica de Transparencia Social, RO S 112, 28-ago-2025; tabla en imagen). Cifras confirmadas en la presentación oficial del SRI 'Reglamento Ley Orgánica de Transparencia Social' (FORO_DIVIDENDOS.pdf, sri.gob.ec). Tarifa única del tramo sobre el 100% del saldo, no marginal",
+      "tramos_tarifa_unica": [
+        [
+          0,
+          100000,
+          0.0
+        ],
+        [
+          100000,
+          1000000,
+          0.0075
+        ],
+        [
+          1000000,
+          10000000,
+          0.0125
+        ],
+        [
+          10000000,
+          100000000,
+          0.0175
+        ],
+        [
+          100000000,
+          500000000,
+          0.0225
+        ],
+        [
+          500000000,
+          null,
+          0.025
+        ]
+      ]
+    },
+    "plazos": {
+      "valor": {
+        "mes": 8,
+        "dia": "noveno dígito (10 a 28)",
+        "contribuyente_especial_dia": 11,
+        "cuotas_opcionales_meses": [
+          8,
+          9,
+          10
+        ]
+      },
+      "estado": "verificado_portal_sri",
+      "base": "RALORTI art. innumerado (DE 191, RO S 153, 28-oct-2025) y Res. NAC-DGERCGC26-00000026; fechas confirmadas en la presentación oficial del SRI (FORO_DIVIDENDOS.pdf). Obligados: sociedades residentes y EP que al 31 de julio no distribuyan utilidades"
+    }
+  },
+  "isd": {
+    "tarifa_general": {
+      "valor": 0.05,
+      "estado": "verificado_portal_sri",
+      "base": "sri.gob.ec/impuesto-a-la-salida-de-divisas-isd, sección tarifas 2026: 'Tarifa general: 5%' (5% desde 01-abr-2024). La página no cita el artículo; falta leer la Ley Reformatoria para la Equidad Tributaria. Portal SRI (sri.gob.ec), leído el 11-dic-2026"
+    },
+    "tarifas_diferenciadas_2026": {
+      "valor": {
+        "farmaceutico": 0.0,
+        "sectores_productivos": 0.025,
+        "combustibles": 0.0
+      },
+      "estado": "verificado_portal_sri",
+      "base": "sri.gob.ec ISD 2026: 0% combustibles y farmacéutico (listado), 2,5% subpartidas de sectores productivos (Acuerdo MPCEI-MPCEI-2026-0003-A y listado 'Subpartidas vigentes 2026'); DE 272 (30-dic-2025) en la base legal. Portal SRI (sri.gob.ec), leído el 11-dic-2026"
+    },
+    "exencion_tarjetas_anual": {
+      "valor": 5188.26,
+      "estado": "verificado_portal_sri",
+      "base": "sri.gob.ec ISD: monto anual exento por tarjetas para 2025-2027. Portal SRI (sri.gob.ec), leído el 11-dic-2026"
+    }
+  },
+  "retenciones": {
+    "renta": {
+      "estado": "verificado",
+      "base": "Res. NAC-DGERCGC26-00000009 (27-feb-2026), vigente desde 01-mar-2026; deroga la NAC-DGERCGC24-00000008. Texto leído en el PDF oficial del SRI (Gaceta Tributaria) el 11-dic-2026. Residual 3% (art. 3); no residentes: art. 4",
+      "valor": {
+        "intereses_a_entidades_financieras": 0.0,
+        "rimpe_negocio_popular_nota_venta": 0.0,
+        "transporte": 0.01,
+        "agropecuario_a_productor": 0.01,
+        "rimpe_emprendedor": 0.01,
+        "agropecuario_a_comerciante": 0.0175,
+        "bienes_muebles": 0.02,
+        "energia": 0.02,
+        "construccion": 0.02,
+        "seguros_primas": 0.02,
+        "mano_de_obra": 0.03,
+        "rendimientos_financieros": 0.03,
+        "publicidad_medios": 0.03,
+        "otros_no_previstos": 0.03,
+        "profesionales_sociedades": 0.05,
+        "comisiones_sociedades": 0.05,
+        "honorarios_personas_naturales": 0.1,
+        "arrendamiento_inmuebles": 0.1,
+        "regalias": 0.1,
+        "docencia": 0.1,
+        "notarios": 0.1
+      }
+    },
+    "iva": {
+      "valor": {
+        "proveedor_no_especial": {
+          "bienes": 0.3,
+          "servicios_y_consultoria": 0.7,
+          "casos_100": 1.0,
+          "nota_100": "servicios profesionales de PN con título, arriendo de inmuebles de PN no obligadas a contabilidad, liquidaciones de compra, dietas, entre otros (art. 4)"
+        },
+        "proveedor_especial_comprador_especial": {
+          "bienes": 0.1,
+          "servicios": 0.2
+        },
+        "no_se_retiene_a": "art. 3: contribuyentes especiales (salvo art. 5), Estado, empresas públicas, aviación, exportadores habituales, etc."
+      },
+      "estado": "verificado",
+      "base": "Res. NAC-DGERCGC20-00000061 (29-sep-2020), arts. 3, 4, 5 y 6, texto leído en el PDF del SRI. Reformada por la NAC-DGERCGC24-00000008 (elimina el inc. 2 del art. 17). La página SRI 'Normativa para agentes de retención' (copia 26-oct-2026) resume los mismos porcentajes. No se leyó un texto codificado con todas las reformas: revisar casos especiales (construcción 30%, exportadores)"
+    },
+    "autorretencion_grandes_contribuyentes": {
+      "valor": null,
+      "estado": "verificado",
+      "base": "Res. NAC-DGERCGC24-00000024 (5S RO 589, 28-jun-2024), art. 5 sustituido por la NAC-DGERCGC26-00000003 (27-ene-2026), leída en el PDF del SRI: porcentaje individual por RUC (0,79% a 10%) en el propio art. 5, sobre la totalidad de ingresos gravados desde enero de 2026. Consultar el % de cada cliente en ese artículo"
+    }
+  }
+}

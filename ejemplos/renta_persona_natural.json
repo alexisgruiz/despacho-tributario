@@ -1,0 +1,10 @@
+{
+  "tipo": "persona_natural",
+  "contribuyente": "PERSONA EJEMPLO (datos ficticios)",
+  "ruc": "0900000000001",
+  "ejercicio": 2026,
+  "base_imponible": 40000.00,
+  "gastos_personales": 9000.00,
+  "cargas_familiares": 0,
+  "retenciones_recibidas": 1500.00
+}

@@ -1,0 +1,2 @@
+fecha,codigo,cliente_id,cliente,tipo,linea,ruta,normas_citadas,nivel_confianza,fecha_corte,revisor,resultado_revision,firmante
+2026-12-11,,1790000001001,GRAN EMPRESA EJEMPLO S.A.,memo,asesoria,ejemplos/calidad/memo_ejemplo.md,RALORTI art. 254,FIRME,2026-12-11,revisor-calidad,APROBADO,PRUEBA

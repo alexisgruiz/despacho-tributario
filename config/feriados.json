@@ -1,0 +1,30 @@
+{
+  "_nota": "Feriados nacionales 2027 tomados de Primicias, que cita el calendario 2026-2030 del Viceministerio de Turismo. Las fechas son coherentes con las reglas de traslado, pero no se leyó el acto oficial (estado: secundaria). El 3-nov (Independencia de Cuenca) aparece unido al feriado de Difuntos (1 y 2 de nov): confirmar. Sumar los feriados locales del cantón.",
+  "estado": "secundaria",
+  "nacionales": {
+    "2026": [],
+    "2027": [
+      "2027-01-01",
+      "2027-02-08",
+      "2027-02-09",
+      "2027-03-26",
+      "2027-04-30",
+      "2027-05-24",
+      "2027-08-09",
+      "2027-10-08",
+      "2027-11-01",
+      "2027-11-02",
+      "2027-12-25"
+    ]
+  },
+  "locales": {
+    "GUAYAQUIL": {
+      "2026": [],
+      "2027": []
+    },
+    "QUITO": {
+      "2026": [],
+      "2027": []
+    }
+  }
+}

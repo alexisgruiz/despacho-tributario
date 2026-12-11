@@ -1,0 +1,18 @@
+{
+  "tipo": "sociedad",
+  "contribuyente": "SOCIEDAD EJEMPLO S.A.S. (datos ficticios)",
+  "ruc": "0990000002001",
+  "ejercicio": 2026,
+  "utilidad_contable": 200000.00,
+  "ingresos_exentos": 10000.00,
+  "gastos_no_deducibles_locales": 15000.00,
+  "gastos_no_deducibles_exterior": 0,
+  "gastos_atribuibles_ingresos_exentos": 500.00,
+  "otras_deducciones": 0,
+  "ajuste_precios_transferencia": 0,
+  "amortizacion_perdidas_solicitada": 60000.00,
+  "proporcion_con_recargo": 0,
+  "retenciones_recibidas": 8000.00,
+  "anticipo_voluntario_pagado": 0,
+  "credito_tributario_anios_anteriores": 0
+}

@@ -1,0 +1,33 @@
+{
+  "_nota": "Configuración del módulo de calidad. No contiene valores legales. La escala de confianza es una PROPUESTA pendiente de aprobación de Alexis Ruiz (ver calidad/escala_confianza.md).",
+  "escala_confianza": {
+    "estado": "propuesta_pendiente_aprobacion",
+    "niveles": ["FIRME", "SÓLIDO", "SOSTENIBLE", "DEFENDIBLE", "INSUFICIENTE"]
+  },
+  "secciones_obligatorias_memo": [
+    "Hechos",
+    "Pregunta",
+    "Normativa aplicada",
+    "Análisis",
+    "Conclusión",
+    "Nivel de confianza",
+    "Riesgos y supuestos",
+    "Fecha de corte"
+  ],
+  "siglas_normas": {
+    "LRTI": "LRTI_2026-04-01.md",
+    "RALORTI": "RALORTI_2026-05-22.md",
+    "COT": "COT_2026-10-19.md",
+    "LC": "Ley_Companias_2026-07-30.md",
+    "CC": "Codigo_Civil_2025-06-17.md",
+    "CRE": "Constitucion_2021-01.md",
+    "COOTAD": "COOTAD_2019-12-31_DESACTUALIZADO.md"
+  },
+  "siglas_prohibidas": {
+    "COOTAD": "El COOTAD cargado es de 2019 (desactualizado). No se cita hasta cargar la versión vigente."
+  },
+  "siglas_con_advertencia": {
+    "CRE": "Constitución actualizada a enero de 2021: confirmar enmiendas posteriores."
+  },
+  "similitud_nombre_conflicto": 0.85
+}
