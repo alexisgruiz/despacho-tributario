@@ -1,6 +1,6 @@
 # Revisión de calidad nivel 1: memo_ejemplo.md
 
-Resultado: **APROBADO CON AVISOS** · Nivel de confianza declarado: FIRME
+Resultado: **APROBADO** · Nivel de confianza declarado: FIRME
 
 ## Citas
 
@@ -14,6 +14,6 @@ Resultado: **APROBADO CON AVISOS** · Nivel de confianza declarado: FIRME
 
 ## Avisos
 
-- La escala de confianza sigue en estado de propuesta: el memo debe decir 'escala en revisión'.
+- Ninguno
 
 Este control no evalúa el razonamiento. Sigue la revisión de nivel 2 (subagente revisor-calidad).

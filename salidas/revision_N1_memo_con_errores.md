@@ -24,7 +24,6 @@ Resultado: **DEVUELTO** · Nivel de confianza declarado: no válido
 
 ## Avisos
 
-- La escala de confianza sigue en estado de propuesta: el memo debe decir 'escala en revisión'.
 - NAC-DGERCGC99-00000001: no está en el kit. Leerla en el portal del SRI antes de citarla.
 
 Este control no evalúa el razonamiento. Sigue la revisión de nivel 2 (subagente revisor-calidad).

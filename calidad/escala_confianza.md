@@ -1,8 +1,7 @@
 # Escala de nivel de confianza
 
-> **PROPUESTA PENDIENTE DE APROBACIÓN.** Esta escala la propuso Claude el 11-dic-2026 y no es
-> una norma ni un estándar. Alexis Ruiz debe confirmarla o cambiarla. Mientras siga pendiente,
-> todo memo dice "Nivel de confianza (escala en revisión)".
+> **Aprobada por Alexis Ruiz el 11-dic-2026.** Es una escala interna del despacho, no una norma
+> ni un estándar externo. Cualquier cambio lo decide Alexis.
 
 ## Por qué existe
 

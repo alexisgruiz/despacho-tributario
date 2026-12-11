@@ -98,8 +98,8 @@ Detalle en `calidad/README.md`. Reglas que se suman a las anteriores:
 10. **Aceptación antes de trabajar:** cliente o encargo nuevo pasa por el skill `aceptacion-cliente`
     (ficha, conflictos con `scripts/revisar_conflictos.py`, alcance). Sin aprobación de Alexis no se
     empieza.
-11. **Toda opinión lleva nivel de confianza** según `calidad/escala_confianza.md`. Esa escala es una
-    **propuesta pendiente de aprobación de Alexis**: mientras lo sea, escribe "(escala en revisión)".
+11. **Toda opinión lleva nivel de confianza** según `calidad/escala_confianza.md` (FIRME, SÓLIDO,
+    SOSTENIBLE, DEFENDIBLE, INSUFICIENTE), escala aprobada por Alexis el 11-dic-2026.
 12. **Nada sale sin la revisión de dos niveles** del skill `revision-calidad`: nivel 1 con
     `scripts/verificar_entregable.py`, nivel 2 con el subagente `revisor-calidad`, y luego la firma de
     Alexis. Lo firmado se anota con `scripts/registrar_entregable.py`.

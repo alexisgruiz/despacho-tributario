@@ -33,7 +33,7 @@ Razonamiento paso a paso, de la norma a los hechos. Exponer la interpretación c
 Respuesta a cada pregunta, con su cita.
 
 ## Nivel de confianza
-Uno de: FIRME, SÓLIDO, SOSTENIBLE, DEFENDIBLE, INSUFICIENTE (escala en revisión: calidad/escala_confianza.md),
+Uno de: FIRME, SÓLIDO, SOSTENIBLE, DEFENDIBLE, INSUFICIENTE (calidad/escala_confianza.md),
 con la razón en una línea.
 
 ## Riesgos y supuestos

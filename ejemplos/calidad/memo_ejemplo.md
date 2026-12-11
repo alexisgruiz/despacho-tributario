@@ -22,7 +22,7 @@ Debe declarar y pagar hasta el día 11 de cada mes, o el día hábil siguiente s
 (RALORTI art. 254).
 
 ## Nivel de confianza
-FIRME (escala en revisión): texto expreso del reglamento, sin conflicto con la ley conocido.
+FIRME: texto expreso del reglamento, sin conflicto con la ley conocido.
 
 ## Riesgos y supuestos
 Los feriados locales del cantón del cliente no están verificados en el kit (❌): confirmar el día

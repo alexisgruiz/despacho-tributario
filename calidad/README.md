@@ -30,7 +30,7 @@ se adoptan como buena práctica.
 
 | Ruta | Qué es |
 |---|---|
-| `escala_confianza.md` | Escala de nivel de confianza (**propuesta pendiente de aprobación**) |
+| `escala_confianza.md` | Escala de nivel de confianza (aprobada por Alexis el 11-dic-2026) |
 | `plantillas/aceptacion_cliente.md` | Ficha de aceptación y continuidad |
 | `plantillas/papel_de_trabajo.md` | Papel de trabajo de cualquier encargo |
 | `plantillas/memo_opinion.md` | Memo de opinión al cliente |
