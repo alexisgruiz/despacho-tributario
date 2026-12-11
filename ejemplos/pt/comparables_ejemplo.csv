@@ -1,0 +1,10 @@
+nombre,pais,fuente,indicador,aceptado,motivo_rechazo
+COMPARABLE A (ficticio),Ecuador,SCVS estados financieros,0.041,si,
+COMPARABLE B (ficticio),Ecuador,SCVS estados financieros,0.052,si,
+COMPARABLE C (ficticio),Colombia,Base de datos comercial,0.038,si,
+COMPARABLE D (ficticio),Perú,Base de datos comercial,0.067,si,
+COMPARABLE E (ficticio),Chile,Base de datos comercial,0.029,si,
+COMPARABLE F (ficticio),México,Base de datos comercial,0.058,si,
+COMPARABLE G (ficticio),Ecuador,SCVS estados financieros,0.047,si,
+COMPARABLE H (ficticio),Ecuador,SCVS estados financieros,-0.012,no,Pérdidas operativas en el año analizado
+COMPARABLE I (ficticio),Colombia,Base de datos comercial,0.044,no,Segmento de negocio distinto sin información segmentada

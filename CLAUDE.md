@@ -114,3 +114,18 @@ Detalle en `calidad/README.md`. Reglas que se suman a las anteriores:
 
 Rutina adicional: **cada trimestre**, cruzar el registro de entregables con los informes de
 vigilancia y listar opiniones afectadas por reformas.
+
+## Módulo de precios de transferencia (desde 11-dic-2026)
+
+Detalle en `precios_transferencia/README.md`; procedimiento en el skill `precios-transferencia`.
+Valores en `config/precios_transferencia.json`, con base y estado (no en `parametros_2026.json`).
+Verificado: anexo si el monto acumulado supera USD 3.000.000 e informe integral si supera USD 10.000.000;
+sin exenciones al régimen desde dic-2023. Pendiente: día exacto de presentación (❌, estimación junio),
+texto vigente de las exclusiones y ficha técnica vigente (🟡).
+
+| Tarea | Comando |
+|---|---|
+| Obligaciones y multas | `python -I scripts/pt_umbral.py operaciones.csv salidas/pt_umbral.xlsx --ruc RUC --estrato otros --ejercicio 2026` |
+| Rango de plena competencia | `python -I scripts/pt_rango.py comparables.csv salidas/pt_rango.xlsx --indicador-parte 0.035 --base-ajuste 25000000` |
+
+Rutina adicional: **cada enero**, revisar umbrales de PT de los clientes con partes relacionadas.

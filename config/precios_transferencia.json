@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "descripcion": "Parámetros del régimen de precios de transferencia (Ecuador). Cada valor con base y estado, igual que parametros_2026.json.",
+    "fecha_corte": "2026-12-11",
+    "estados": "verificado = leído en texto oficial; verificado_portal_sri = cifra oficial del SRI sin leer el artículo; secundaria = fuente no oficial; no_verificado; inferido = deducción propia a partir de normas leídas"
+  },
+  "umbrales": {
+    "anexo_opr": {
+      "valor": 3000000,
+      "regla": "monto acumulado SUPERIOR a este valor en el mismo período fiscal",
+      "estado": "verificado",
+      "base": "Res. NAC-DGERCGC15-00000455 art. 2, sustituido por NAC-DGERCGC23-00000025 art. 1 num. 1; sin cambio según NAC-DGERCGC25-00000012 (PDF del SRI, firmada 7-jun-2025; 4S RO 55, 9-jun-2025 según Lexis)"
+    },
+    "informe_integral": {
+      "valor": 10000000,
+      "regla": "monto acumulado SUPERIOR a este valor; se presenta además del anexo",
+      "estado": "verificado",
+      "base": "Mismas resoluciones. La ficha de trámite de gob.ec (SRI-019-20-19) aún dice USD 15 millones: cifra anterior a la reforma de 2023"
+    }
+  },
+  "exenciones_regimen": {
+    "valor": "ninguna",
+    "estado": "verificado",
+    "base": "El quinto artículo innumerado a continuación del LRTI art. 15 (exención por impuesto causado > 3% de ingresos) fue derogado por el art. 9 de la Ley Orgánica de Eficiencia Económica y Generación de Empleo (S RO 461, 20-dic-2023). Así lo recoge la Res. NAC-DGERCGC24-00000020. RALORTI art. 84 todavía menciona la exención: prevalece la ley (Constitución art. 425)."
+  },
+  "vinculacion_por_porcentaje": {
+    "capital": {
+      "valor": 0.25,
+      "estado": "verificado",
+      "base": "RALORTI art. 4 nums. 1 a 3: titularidad directa o indirecta del 25% o más del capital o fondos propios"
+    },
+    "proporcion_transacciones": {
+      "valor": 0.5,
+      "estado": "verificado",
+      "base": "RALORTI art. 4 num. 4: 50% o más de ventas o compras con una misma persona; el SRI debe notificar y el sujeto pasivo puede demostrar que no hay vinculación por dirección, administración, control o capital"
+    }
+  },
+  "plazo": {
+    "regla": "No mayor a dos meses desde la exigibilidad de la declaración del impuesto a la renta",
+    "estado": "verificado",
+    "base": "RALORTI art. 84; Res. NAC-DGERCGC15-00000455 art. 5 remite a los plazos del reglamento",
+    "fecha_concreta": {
+      "valor": null,
+      "estado": "inferido",
+      "base": "Para sociedades la renta vence en abril según noveno dígito (RALORTI art. 72); dos meses después sería junio. No se encontró un artículo vigente que fije el día exacto. Las transitorias (ejercicios 2014, 2019, 2023, 2024) usaron las fechas de las declaraciones mensuales por noveno dígito. Confirmar cada año en el portal del SRI."
+    }
+  },
+  "metodos": {
+    "valor": [
+      "Precio comparable no controlado",
+      "Precio de reventa",
+      "Costo adicionado",
+      "Distribución de utilidades",
+      "Márgenes transaccionales de utilidad operacional"
+    ],
+    "estado": "verificado",
+    "base": "RALORTI art. 85"
+  },
+  "rango_plena_competencia": {
+    "valor": "Primer a tercer cuartil; fuera del rango se ajusta a la mediana",
+    "estado": "verificado",
+    "base": "RALORTI art. 87 (mediana y cuartiles con 'métodos estadísticos convencionales'; la norma no fija la fórmula exacta del cuartil)"
+  },
+  "referencia_tecnica": {
+    "valor": "Directrices OCDE vigentes al 1 de enero del período fiscal, en lo que sean congruentes con la ley, tratados, reglamento y resoluciones",
+    "estado": "verificado",
+    "base": "RALORTI art. 89"
+  },
+  "consulta_valoracion_previa": {
+    "valor": "Vinculante para el ejercicio en curso, el anterior y los tres siguientes; plazo de absolución de dos años",
+    "estado": "verificado",
+    "base": "LRTI artículo innumerado a continuación del art. 15 (cuarto); RALORTI art. 88"
+  },
+  "multa_maxima_ley": {
+    "valor": 15000,
+    "estado": "verificado",
+    "base": "LRTI artículo innumerado a continuación del art. 22; RALORTI art. 84"
+  },
+  "multas": {
+    "estado": "verificado",
+    "base": "Res. NAC-DGERCGC15-00000455 arts. 13 y 14, agregados por NAC-DGERCGC24-00000020 art. 2 (texto en normativa/fuentes/)",
+    "estratos": [
+      "grandes_contribuyentes",
+      "contribuyentes_especiales",
+      "otros"
+    ],
+    "no_presentacion_informe": {
+      "grandes_contribuyentes": 15000,
+      "contribuyentes_especiales": 7500,
+      "otros": 3750
+    },
+    "no_presentacion_anexo": {
+      "grandes_contribuyentes": 10000,
+      "contribuyentes_especiales": 5000,
+      "otros": 2500
+    },
+    "incompleta_inexacta_liquidacion_voluntaria": {
+      "grandes_contribuyentes": 11250,
+      "contribuyentes_especiales": 5625,
+      "otros": 2812
+    },
+    "incompleta_inexacta_detectada_por_sri": {
+      "grandes_contribuyentes": 15000,
+      "contribuyentes_especiales": 7500,
+      "otros": 3750
+    },
+    "tardia_liquidacion_voluntaria": {
+      "grandes_contribuyentes": 750,
+      "contribuyentes_especiales": 375,
+      "otros": 187
+    },
+    "tardia_liquidada_por_sri": {
+      "grandes_contribuyentes": 1000,
+      "contribuyentes_especiales": 500,
+      "otros": 250
+    },
+    "nota": "Las multas por información incompleta o inexacta y por no presentación son 'por cada obligación'. El estrato se fija al 1 de enero del ejercicio en que nace la obligación (art. 12)."
+  },
+  "exclusiones_monto_acumulado": {
+    "estado": "secundaria",
+    "base": "Res. NAC-DGERCGC15-00000455 art. 3 (PDF del SRI, versión 2015) reformado por NAC-DGERCGC23-00000025 art. 1 num. 2 (copia publicada por Asobanca, no por el SRI). Confirmar el texto codificado.",
+    "codigos": {
+      "a": "Aportes de capital en efectivo en dólares",
+      "b": "Reclasificaciones o compensaciones contables que no afectan resultados",
+      "c": "Pagos en efectivo en dólares de dividendos o de capital (pasivos)",
+      "d": "Ingresos de los arts. 27, 27.1 y 31 LRTI y sus activos, pasivos y gastos relacionados",
+      "e": "Operaciones con entidades de derecho público o empresas públicas ecuatorianas (texto 2015; confirmar si sigue tras la reforma de 2023)",
+      "f": "Operaciones con metodología aprobada en consulta de valoración previa",
+      "g": "Operaciones de pasivo, salvo préstamos contraídos en el período",
+      "h": "Operaciones con partes relacionadas locales, salvo las excepciones del literal (contraparte con ingresos de arts. 27, 27.1 o 31; base imponible negativa; exención o tarifa reducida; administrador de ZEDE; recursos no renovables; titulares en paraísos fiscales, entre otras)"
+    }
+  },
+  "ficha_tecnica_ipt": {
+    "valor": "Versión 3.00 (16-dic-2015) leída en el portal del SRI",
+    "estado": "secundaria",
+    "base": "La Res. NAC-DGERCGC24-00000020 (transitoria segunda) menciona una Ficha Técnica publicada en sri.gob.ec el 27-may-2024: la versión vigente no se ha leído. No presentar el IPT conforme a la ficha vigente es información incompleta (art. 13 lit. b.1 num. 1)."
+  },
+  "paraisos_fiscales": {
+    "valor": "Lista de la Res. NAC-DGERCGC15-00000052 art. 2. Salieron Andorra (jun-2025), Panamá (ago-2025) y Emiratos Árabes Unidos (nov-2025)",
+    "estado": "verificado",
+    "base": "NAC-DGECCGC25-00000013, NAC-DGERCGC25-00000021, NAC-DGERCGC25-00000037 (ver normativa/resoluciones_sri/). Las transacciones con sociedades en paraísos o jurisdicciones de menor imposición convierten a las partes en relacionadas (LRTI artículo innumerado a continuación del art. 4)."
+  }
+}

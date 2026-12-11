@@ -1,0 +1,9 @@
+parte,id_parte,pais,vinculo,localizacion,tipo,concepto,monto,exclusion
+MATRIZ FICTICIA INC.,EXT-001,Estados Unidos,capital,exterior,egreso,Compra de inventario para reventa,6200000,
+MATRIZ FICTICIA INC.,EXT-001,Estados Unidos,capital,exterior,egreso,Regalías por uso de marca,850000,
+MATRIZ FICTICIA INC.,EXT-001,Estados Unidos,capital,exterior,pasivo,Préstamo recibido en el ejercicio,2000000,
+MATRIZ FICTICIA INC.,EXT-001,Estados Unidos,capital,exterior,pasivo,Pago de capital de préstamo anterior,500000,c
+FILIAL ANDINA FICTICIA S.A.,EXT-002,Perú,capital,exterior,ingreso,Venta de producto terminado,1400000,
+SERVICIOS LOCALES FICTICIOS S.A.,0990000000001,Ecuador,capital,local,egreso,Servicios administrativos,300000,h
+DISTRIBUIDOR CARIBE FICTICIO LTD.,EXT-003,Bahamas,paraiso_fiscal,exterior,ingreso,Venta a distribuidor,420000,
+MATRIZ FICTICIA INC.,EXT-001,Estados Unidos,capital,exterior,activo,Aporte de capital en efectivo,1000000,a
